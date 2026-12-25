@@ -4,10 +4,7 @@ stages:
     cmd: python -m src.prepare
     deps:
       - src/prepare.py
-      - data/sample_tickets.csv
     params:
-      - data.source
-      - data.test_size
-      - data.seed
+      - data
     outs:
       - data/prepared

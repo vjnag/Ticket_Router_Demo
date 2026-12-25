@@ -1,0 +1,21 @@
+schema: '2.0'
+stages:
+  prepare:
+    cmd: python -m src.prepare
+    deps:
+    - path: src/prepare.py
+      hash: md5
+      md5: 91f673f75367ead387991252da981a5b
+      size: 1552
+    params:
+      params.yaml:
+        data:
+          source: ag_news
+          test_size: 0.2
+          seed: 42
+    outs:
+    - path: data/prepared
+      hash: md5
+      md5: ea1c990c8b2e86595acc4c8181995ce5.dir
+      size: 31481335
+      nfiles: 2

@@ -1,5 +1,5 @@
 
 data:
-  source: sample
+  source: ag_news
   test_size: 0.2
-  seed: 100
+  seed: 42
